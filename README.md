@@ -6,7 +6,7 @@ This project helps users track expenses, manage budgets, and gain better control
 ---
 
 ## 🚀 Live Demo
-🔗 https://lnkd.in/dRA64Hbs
+🔗 [https://lnkd.in/dRA64Hbs](https://nadaahmed159.github.io/Mudabbir-Financial-Dashboard/)
 
 ---
 
