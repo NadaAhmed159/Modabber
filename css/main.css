@@ -233,9 +233,8 @@ a {
   justify-content: space-between;
 
   background-color: #f4f8fd;
-    gap: .75rem;
-    padding: 12px;
-
+  gap: 0.75rem;
+  padding: 12px;
 }
 .layout .main .header .right {
   display: flex;
@@ -251,7 +250,7 @@ a {
   color: #4a5565;
   margin-block: 0;
 }
-.layout .main .header  .active {
+.layout .main .header .active {
   color: #008236;
   background-color: #f0fdf4;
   font-weight: 500;
@@ -264,18 +263,18 @@ a {
   gap: 0.5rem;
   order: 2;
 }
-.layout .main .header  .active .stat {
+.layout .main .header .active .stat {
   width: 0.5rem;
   height: 0.5rem;
   border-radius: 50%;
   animation: active 2s infinite alternate;
 }
-.layout .main .header  .active span {
+.layout .main .header .active span {
   font-size: 12px;
 }
 .layout .main .header .left {
   display: flex;
-  align-items:  center;
+  align-items: center;
   gap: 0.5rem;
 }
 .layout .main .header .left span {
@@ -316,10 +315,10 @@ a {
   box-shadow:
     0 1px 3px 0 #0000001a,
     0 1px 2px -1px #0000001a;
-    margin-right: auto;
+  margin-right: auto;
 }
-.layout .main .header .left .account .title  {  display: none;
-
+.layout .main .header .left .account .title {
+  display: none;
 }
 .layout .main .header .left .account .title h2 {
   margin: 0;
@@ -818,6 +817,7 @@ a {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  gap: .75rem;
 }
 
 .layout .main .budget-overview .category {
@@ -1216,7 +1216,19 @@ a {
   color: #d1d5dc;
   font-size: 0.75rem;
   display: block;
-  margin-block: 0.375rem;
+  margin: 0.375rem 0 0 1.25rem;
+
+}
+.layout
+  .main
+  .payment-methods
+  .card-container
+  .card.third
+  .card-back
+  .cvv-field
+  span {
+  margin: 0.375rem 0 0 2.5rem;
+
 }
 .layout .main .payment-methods .card-container .card .card-back .cvv-field div {
   background-color: #fff;
@@ -1226,7 +1238,18 @@ a {
   border-radius: 0.375rem;
   font-weight: 700;
 }
-
+.layout .main .payment-methods .card-container .card .card-front .main-card {
+  color: #fff;
+  position: absolute;
+  top: 0.625rem;
+  left: 0.75rem;
+  backdrop-filter: blur(4px);
+  background: #ffffff24;
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
 /***** End payment method *****/
 
 /***** income vs expences *****/
